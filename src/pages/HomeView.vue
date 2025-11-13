@@ -1,7 +1,7 @@
 <template>
   <NavBar />
 
-  <div class="p-10 bold text-xl">
+  <div class="p-10 bold text-xl flex flex-col items-center gap-2">
     <div><strong>TURNO 1:</strong></div>
     <input type="number" placeholder="Valor" class="input input-neutral" v-model="turno1" />
 
