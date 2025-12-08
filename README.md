@@ -1,6 +1,6 @@
 # Calculo de Caixa
 
-This template should help get you started developing with Vue 3 in Vite.
+## O projeto foi feito com propósito de trazer facilidade para quem trabalha com o comércio, tornando algo digital.
 
 ## Recommended IDE Setup
 
